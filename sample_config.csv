@@ -1,0 +1,18 @@
+port,pin,mode,enabled,description
+1,2,digital_input,true,Pin 2 – Digital Input
+2,2,digital_output,true,Pin 2 – Digital Output
+3,4,io_link,true,Pin 4 – IO-Link master
+4,4,digital_input,true,Pin 4 – Digital Input
+5,4,digital_output,true,Pin 4 – Digital Output
+6,1,digital_input,false,Pin 1 – Digital Input (disabled)
+7,1,digital_output,false,Pin 1 – Digital Output (disabled)
+8,3,digital_input,false,Pin 3 – Digital Input (disabled)
+9,3,digital_output,false,Pin 3 – Digital Output (disabled)
+10,5,digital_input,false,Pin 5 – Digital Input (disabled)
+11,5,digital_output,false,Pin 5 – Digital Output (disabled)
+12,6,digital_input,false,Pin 6 – Digital Input (disabled)
+13,6,digital_output,false,Pin 6 – Digital Output (disabled)
+14,7,digital_input,false,Pin 7 – Digital Input (disabled)
+15,7,digital_output,false,Pin 7 – Digital Output (disabled)
+16,8,digital_input,false,Pin 8 – Digital Input (disabled)
+17,8,digital_output,false,Pin 8 – Digital Output (disabled)
